@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Jess Vencent Villaester | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: radial-gradient(circle at top, #0f2027, #000000);
+            color: #e5e7eb;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .wrapper {
+            width: 95%;
+            max-width: 900px;
+            padding: 30px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.06);
+            border-radius: 20px;
+            padding: 40px 30px;
+            box-shadow: 0 0 40px rgba(0, 255, 180, 0.3);
+            backdrop-filter: blur(12px);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 2.6rem;
+            color: #00ffb4;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 1.1rem;
+            opacity: 0.85;
+        }
+
+        .sections {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        section {
+            padding: 25px;
+            border-radius: 16px;
+            background: rgba(0, 0, 0, 0.35);
+            border: 1px solid rgba(0, 255, 180, 0.25);
+            transition: all 0.3s ease;
+        }
+
+        section:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 0 25px rgba(0, 255, 180, 0.5);
+        }
+
+        section h2 {
+            font-size: 1.4rem;
+            color: #00ffb4;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        section p {
+            text-align: center;
+            font-size: 0.95rem;
+        }
+
+        ul {
+            list-style: none;
+            padding-top: 10px;
+        }
+
+        ul li {
+            padding: 8px 0;
+            text-align: center;
+        }
+
+        .project {
+            font-weight: bold;
+            color: #7fffd4;
+            text-align: center;
+        }
+
+        .contact {
+            margin-top: 40px;
+            padding: 25px;
+            text-align: center;
+            border-radius: 16px;
+            background: rgba(0, 255, 180, 0.08);
+            border: 1px solid rgba(0, 255, 180, 0.4);
+        }
+
+        .contact h2 {
+            color: #00ffb4;
+            margin-bottom: 10px;
+        }
+
+        .contact a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            margin-top: 25px;
+            text-align: center;
+            font-size: 0.85rem;
+            opacity: 0.6;
+        }
+
+        /* Mobile Optimization */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="wrapper">
+    <div class="card">
+
+        <!-- Header -->
+        <header>
+            <h1>Jess Vencent Villaester</h1>
+            <p>BSIT Student | 3-Northeast</p>
+        </header>
+
+        <!-- Sections -->
+        <div class="sections">
+
+            <!-- Career Objective -->
+            <section>
+                <h2>🎯 Career Objective</h2>
+                <p>
+                    An aspiring IT professional with a strong interest in cybersecurity,
+                    aiming to protect digital systems, enhance network security, and
+                    continuously learn modern security technologies.
+                </p>
+            </section>
+
+            <!-- Skills -->
+            <section>
+                <h2>🛠 Skills</h2>
+                <ul>
+                    <li>Basic Cybersecurity Concepts</li>
+                    <li>Network Security Awareness</li>
+                    <li>Computer Troubleshooting</li>
+                    <li>HTML &amp; CSS Fundamentals</li>
+                    <li>Critical Thinking</li>
+                </ul>
+            </section>
+
+            <!-- Project -->
+            <section>
+                <h2>📂 Project</h2>
+                <p class="project">CYBERSECURITY</p>
+                <p>
+                    Focused on understanding digital threats, data protection,
+                    and security best practices.
+                </p>
+            </section>
+
+        </div>
+
+        <!-- Contact -->
+        <div class="contact">
+            <h2>📞 Contact</h2>
+            <p>
+                Facebook:
+                <a href="https://www.facebook.com/" target="_blank">
+                    Jess Vencent Villaester
+                </a>
+            </p>
+        </div>
+
+        <!-- Footer -->
+        <footer>
+            © 2026 Jess Vencent Villaester | Portfolio
+        </footer>
+
+    </div>
+</div>
+
+</body>
+</html>
